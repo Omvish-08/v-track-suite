@@ -1,0 +1,7 @@
+{
+  "name": "V-TRACK Security Suite",
+  "description": "A high-performance vehicle tracking and security dashboard with real-time simulation, AI-powered threat analysis using Gemini, and advanced fleet monitoring.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
